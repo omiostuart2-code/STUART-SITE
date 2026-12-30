@@ -1,0 +1,16 @@
+{
+  "name": "Stuart | Dream Create Inspire",
+  "short_name": "Stuart HQ",
+  "description": "A personal digital world exploring technology, AI, creativity and ideas.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#050816",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

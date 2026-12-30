@@ -1,0 +1,1250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="Stuart — Dream. Create. Inspire. A personal digital world exploring technology, AI, creativity and ideas."
+    >
+
+    <meta name="theme-color" content="#050816">
+    <meta name="author" content="Stuart">
+
+    <!-- Social sharing preview -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="STUART | Dream • Create • Inspire">
+    <meta property="og:description" content="A personal digital world exploring technology, AI, creativity and ideas.">
+    <meta property="og:image" content="images/hero.jpg">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="STUART | Dream • Create • Inspire">
+    <meta name="twitter:description" content="A personal digital world exploring technology, AI, creativity and ideas.">
+
+    <title>STUART | Dream • Create • Inspire</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="manifest" href="site.webmanifest">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<!-- ==========================================
+     SCROLL PROGRESS BAR
+     ========================================== -->
+
+<div class="scroll-progress" aria-hidden="true">
+    <span id="scroll-progress-bar"></span>
+</div>
+
+<!-- ==========================================
+     BOOT LOADER
+     ========================================== -->
+
+<div id="boot-loader" class="boot-loader">
+
+    <div class="boot-content">
+
+        <div class="boot-logo">STUART HQ</div>
+
+        <div class="boot-line" id="boot-line">
+            INITIALIZING SYSTEM<span class="boot-dots">...</span>
+        </div>
+
+        <div class="boot-bar-track">
+            <div class="boot-bar-fill" id="boot-bar-fill"></div>
+        </div>
+
+        <div class="boot-percent" id="boot-percent">0%</div>
+
+    </div>
+
+</div>
+
+<!-- ==========================================
+     WELCOME SCREEN
+     ========================================== -->
+
+<div id="welcome-screen" class="welcome-screen">
+
+    <div class="welcome-content">
+
+        <div class="welcome-kicker">
+            STUART HQ // SYSTEM ONLINE
+        </div>
+
+        <h1>
+            WELCOME TO<br>
+            <span>STUART</span>
+        </h1>
+
+        <p>
+            DREAM • CREATE • INSPIRE
+        </p>
+
+        <button id="enter-site" class="btn">
+            ENTER WEBSITE →
+        </button>
+
+    </div>
+
+</div>
+
+    <!-- ==========================================
+         HEADER / NAVIGATION
+         ========================================== -->
+
+    <header class="site-header">
+
+        <a href="#home" class="logo">STUART</a>
+
+        <button
+            class="menu-toggle"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+        >
+            ☰
+        </button>
+
+        <nav class="site-nav" aria-label="Main navigation">
+
+            <a href="#home" class="active">Home</a>
+            <a href="#about">Profile</a>
+            <a href="#toolkit">Toolkit</a>
+            <a href="#projects">Projects</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+    </header>
+
+
+    <!-- ==========================================
+         MAIN CONTENT
+         ========================================== -->
+
+    <main>
+
+        <!-- ======================================
+             HOME / HERO
+             ====================================== -->
+
+        <section id="home" class="section hero-section">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    WELCOME TO MY DIGITAL WORLD
+                </div>
+
+                <div class="hero-kicker">
+                    STUART HQ // CREATIVE COMMAND CENTER
+                </div>
+
+                <h1>
+                    DREAM.<br>
+                    CREATE.<br>
+                    INSPIRE.
+                </h1>
+
+                <p class="hero-typed">
+                    I am a <span id="typed-role">CREATOR</span><span class="typed-cursor">|</span>
+                </p>
+
+                <p class="hero-description">
+                    A place where creativity, technology, artificial
+                    intelligence, ideas and ambition come together.
+                </p>
+
+                <div class="hero-buttons">
+
+                    <a href="#projects" class="btn">
+                        Explore My Work
+                    </a>
+
+                    <a href="#about" class="btn secondary">
+                        Enter Profile
+                    </a>
+
+                </div>
+
+
+                <!-- SYSTEM STATUS -->
+
+                <div class="system-status">
+
+                    <div class="status-item">
+                        <span class="status-dot"></span>
+
+                        <span>SYSTEM</span>
+
+                        <strong>ONLINE</strong>
+                    </div>
+
+
+                    <div class="status-item">
+
+                        <span class="status-dot"></span>
+
+                        <span>CREATIVE MODE</span>
+
+                        <strong>ACTIVE</strong>
+
+                    </div>
+
+
+                    <div class="status-item">
+
+                        <span class="status-dot"></span>
+
+                        <span>BUILD STATUS</span>
+
+                        <strong>IN PROGRESS</strong>
+
+                    </div>
+
+
+                    <div class="status-item">
+
+                        <span class="status-dot"></span>
+
+                        <span>MISSION</span>
+
+                        <strong>CREATE</strong>
+
+                    </div>
+
+                </div>
+
+
+                <!-- HQ CLOCK -->
+
+                <div class="hud-clock">
+
+                    <span class="hud-label">
+                        HQ TIME
+                    </span>
+
+                    <span id="hq-clock">
+                        00:00:00
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- HERO VISUAL -->
+
+<div class="hero-image">
+                <img
+                    src="images/hero.jpg"
+                    alt="Stuart"
+                    width="720"
+                    height="1280"
+                    loading="eager"
+                    decoding="async"
+                >
+            </div>
+
+            <div class="hero-visual" aria-hidden="true">
+
+                <div class="orbit orbit-one"></div>
+                <div class="orbit orbit-two"></div>
+                <div class="orbit orbit-three"></div>
+
+                <div class="hero-core">
+
+                    <div class="core-ring"></div>
+
+                    <span>STUART</span>
+
+                    <small>HQ ONLINE</small>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             ABOUT / PROFILE
+             ====================================== -->
+
+        <section id="about" class="section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    WHO I AM
+                </p>
+
+                <h2>
+                    About Me
+                </h2>
+
+            </div>
+
+<div class="about-image">
+                <img
+                    src="images/about.jpg"
+                    alt="Stuart profile"
+                    width="720"
+                    height="1280"
+                    loading="lazy"
+                    decoding="async"
+                >
+            </div>
+
+            <div class="about-panel">
+
+
+                <!-- PROFILE TEXT -->
+
+                <div class="about-text">
+
+                    <div class="section-tag">
+                        PROFILE // 01
+                    </div>
+
+                    <h3>
+                        Dream. Create. Inspire.
+                    </h3>
+
+                    <p>
+                        Welcome to my digital world. I am Stuart,
+                        a young creator who loves exploring technology,
+                        creativity, artificial intelligence and new ideas.
+                    </p>
+
+                    <p>
+                        This website is my digital space for sharing
+                        projects, experiments, creative concepts and
+                        ideas that I hope to bring to life.
+                    </p>
+
+                    <p>
+                        I believe that big ideas can begin with small
+                        steps. Every project is another opportunity to
+                        learn, experiment and create something meaningful.
+                    </p>
+
+
+                    <div class="about-principles">
+
+                        <div>
+                            <strong>01</strong>
+                            <span>DREAM</span>
+                        </div>
+
+                        <div>
+                            <strong>02</strong>
+                            <span>CREATE</span>
+                        </div>
+
+                        <div>
+                            <strong>03</strong>
+                            <span>INSPIRE</span>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- PROFILE HUD -->
+
+                <div class="profile-hud">
+
+                    <div class="profile-hud-header">
+
+                        <span class="status-dot"></span>
+
+                        <span>
+                            STUART PROFILE
+                        </span>
+
+                        <strong>
+                            ACTIVE
+                        </strong>
+
+                    </div>
+
+
+                    <div class="profile-row">
+
+                        <span>ROLE</span>
+
+                        <strong>
+                            CREATOR &amp; EXPLORER
+                        </strong>
+
+                    </div>
+
+
+                    <div class="profile-row">
+
+                        <span>FOCUS</span>
+
+                        <strong>
+                            TECHNOLOGY • AI • CREATIVITY
+                        </strong>
+
+                    </div>
+
+
+                    <div class="profile-row">
+
+                        <span>MODE</span>
+
+                        <strong>
+                            LEARNING &amp; BUILDING
+                        </strong>
+
+                    </div>
+
+
+                    <div class="profile-row">
+
+                        <span>VISION</span>
+
+                        <strong>
+                            DREAM • CREATE • INSPIRE
+                        </strong>
+
+                    </div>
+
+
+                    <div class="profile-meter">
+
+                        <div class="meter-label">
+
+                            <span>
+                                CREATIVE ENERGY
+                            </span>
+
+                            <span>
+                                ACTIVE
+                            </span>
+
+                        </div>
+
+                        <div class="meter-track">
+
+                            <span></span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CREATOR SVG -->
+
+            <div class="creator-visual">
+
+                <div class="creator-scan"></div>
+
+                <div class="creator-frame">
+
+                    <div class="frame-corner top-left"></div>
+                    <div class="frame-corner top-right"></div>
+                    <div class="frame-corner bottom-left"></div>
+                    <div class="frame-corner bottom-right"></div>
+
+
+                    <svg
+                        class="creator-svg"
+                        viewBox="0 0 400 300"
+                        role="img"
+                        aria-label="Abstract futuristic creator visual"
+                    >
+
+                        <circle
+                            cx="200"
+                            cy="150"
+                            r="92"
+                            fill="none"
+                            stroke="rgba(77,166,255,0.25)"
+                            stroke-width="2"
+                        />
+
+                        <circle
+                            cx="200"
+                            cy="150"
+                            r="70"
+                            fill="none"
+                            stroke="rgba(77,166,255,0.45)"
+                            stroke-width="2"
+                        />
+
+                        <circle
+                            cx="200"
+                            cy="150"
+                            r="42"
+                            fill="rgba(77,166,255,0.08)"
+                            stroke="#4da6ff"
+                            stroke-width="2"
+                        />
+
+                        <path
+                            d="M130 190 L165 115 L200 175 L235 105 L270 190"
+                            fill="none"
+                            stroke="#4da6ff"
+                            stroke-width="3"
+                            stroke-linecap="round"
+                        />
+
+                        <circle
+                            cx="200"
+                            cy="150"
+                            r="8"
+                            fill="#ffffff"
+                        />
+
+                        <line
+                            x1="70"
+                            y1="150"
+                            x2="125"
+                            y2="150"
+                            stroke="rgba(77,166,255,0.5)"
+                            stroke-width="2"
+                        />
+
+                        <line
+                            x1="275"
+                            y1="150"
+                            x2="330"
+                            y2="150"
+                            stroke="rgba(77,166,255,0.5)"
+                            stroke-width="2"
+                        />
+
+                        <line
+                            x1="200"
+                            y1="55"
+                            x2="200"
+                            y2="95"
+                            stroke="rgba(77,166,255,0.5)"
+                            stroke-width="2"
+                        />
+
+                        <line
+                            x1="200"
+                            y1="205"
+                            x2="200"
+                            y2="245"
+                            stroke="rgba(77,166,255,0.5)"
+                            stroke-width="2"
+                        />
+
+                    </svg>
+
+
+                    <div class="creator-label top-label">
+                        CREATIVE CORE
+                    </div>
+
+                    <div class="creator-label bottom-label">
+                        SYSTEM 01 // ONLINE
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             TOOLKIT / STATS
+             ====================================== -->
+
+        <section id="toolkit" class="section toolkit-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    HQ SYSTEMS REPORT
+                </p>
+
+                <h2>
+                    Toolkit &amp; Stats
+                </h2>
+
+            </div>
+
+            <div class="stats-grid">
+
+                <div class="stat-card">
+                    <div class="stat-number" data-count="4">0</div>
+                    <div class="stat-label">Active Missions</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number" data-count="12">0</div>
+                    <div class="stat-label">Ideas Logged</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number" data-count="100">0</div>
+                    <div class="stat-label">% Creative Mode</div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-number" data-count="365">0</div>
+                    <div class="stat-label">Days Building</div>
+                </div>
+
+            </div>
+
+            <div class="toolkit-grid">
+
+                <div class="toolkit-chip">
+                    <span class="status-dot"></span> Artificial Intelligence
+                </div>
+
+                <div class="toolkit-chip">
+                    <span class="status-dot"></span> Content Creation
+                </div>
+
+                <div class="toolkit-chip">
+                    <span class="status-dot"></span> Web Design
+                </div>
+
+                <div class="toolkit-chip">
+                    <span class="status-dot"></span> Video Editing
+                </div>
+
+                <div class="toolkit-chip">
+                    <span class="status-dot"></span> Creative Writing
+                </div>
+
+                <div class="toolkit-chip">
+                    <span class="status-dot"></span> Problem Solving
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             PROJECTS
+             ====================================== -->
+
+        <section id="projects" class="section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    WHAT I CREATE
+                </p>
+
+                <h2>
+                    My Projects
+                </h2>
+
+            </div>
+
+
+            <!-- MISSION CONTROL -->
+
+            <div class="mission-control">
+
+                <div class="mission-header">
+
+                    <span class="status-dot"></span>
+
+                    <span>
+                        MISSION CONTROL
+                    </span>
+
+                    <strong>
+                        ACTIVE
+                    </strong>
+
+                </div>
+
+
+                <div class="mission-line">
+
+                    <span>
+                        PRIMARY FOCUS
+                    </span>
+
+                    <span>
+                        CREATIVE TECHNOLOGY
+                    </span>
+
+                </div>
+
+
+                <div class="mission-line">
+
+                    <span>
+                        CURRENT MODE
+                    </span>
+
+                    <span>
+                        BUILDING
+                    </span>
+
+                </div>
+
+
+                <div class="mission-line">
+
+                    <span>
+                        NEXT OBJECTIVE
+                    </span>
+
+                    <span>
+                        CREATE • INSPIRE
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <!-- PROJECT GRID -->
+
+<div class="projects-image">
+                <img
+                    src="images/projects.jpg"
+                    alt="Stuart creative project"
+                    width="1000"
+                    height="1777"
+                    loading="lazy"
+                    decoding="async"
+                >
+            </div>
+
+            <div class="projects-grid">
+
+
+                <article class="project-card">
+
+                    <span class="project-status">
+                        ACTIVE MISSION
+                    </span>
+
+                    <div class="project-number">
+                        01
+                    </div>
+
+                    <h3>
+                        Technology
+                    </h3>
+
+                    <p>
+                        Exploring technology, programming,
+                        artificial intelligence and new digital ideas.
+                    </p>
+
+                    <a
+                        href="#contact"
+                        class="project-link"
+                    >
+                        Launch Mission →
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <span class="project-status">
+                        CREATING
+                    </span>
+
+                    <div class="project-number">
+                        02
+                    </div>
+
+                    <h3>
+                        Content Creation
+                    </h3>
+
+                    <p>
+                        Creating videos, stories, creative concepts
+                        and inspiring digital content.
+                    </p>
+
+                    <a
+                        href="#contact"
+                        class="project-link"
+                    >
+                        View Project →
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <span class="project-status">
+                        EXPLORING
+                    </span>
+
+                    <div class="project-number">
+                        03
+                    </div>
+
+                    <h3>
+                        Creative Ideas
+                    </h3>
+
+                    <p>
+                        Turning imagination into concepts,
+                        experiments and new possibilities.
+                    </p>
+
+                    <a
+                        href="#contact"
+                        class="project-link"
+                    >
+                        Explore →
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <span class="project-status">
+                        IN DEVELOPMENT
+                    </span>
+
+                    <div class="project-number">
+                        04
+                    </div>
+
+                    <h3>
+                        JARVIS
+                    </h3>
+
+                    <p>
+                        Exploring the future of personal AI,
+                        interfaces and intelligent digital systems.
+                    </p>
+
+                    <a
+                        href="#contact"
+                        class="project-link"
+                    >
+                        Open Mission →
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <span class="project-status">
+                        CREATIVE MODE
+                    </span>
+
+                    <div class="project-number">
+                        05
+                    </div>
+
+                    <h3>
+                        Digital Stories
+                    </h3>
+
+                    <p>
+                        Building stories, characters and creative
+                        worlds designed to inspire people.
+                    </p>
+
+                    <a
+                        href="#blog"
+                        class="project-link"
+                    >
+                        Read Stories →
+                    </a>
+
+                </article>
+
+
+                <article class="project-card">
+
+                    <span class="project-status">
+                        COMING SOON
+                    </span>
+
+                    <div class="project-number">
+                        06
+                    </div>
+
+                    <h3>
+                        Future Ideas
+                    </h3>
+
+                    <p>
+                        New experiments and ambitious ideas waiting
+                        to become real projects.
+                    </p>
+
+                    <a
+                        href="#contact"
+                        class="project-link"
+                    >
+                        Stay Tuned →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             BLOG
+             ====================================== -->
+
+        <section id="blog" class="section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    FROM THE CREATIVE LOG
+                </p>
+
+                <h2>
+                    Stuart's Blog
+                </h2>
+
+            </div>
+
+<div class="blog-image">
+                <img
+                    src="images/blog.jpg"
+                    alt="Stuart creative world"
+                    width="1000"
+                    height="1777"
+                    loading="lazy"
+                    decoding="async"
+                >
+            </div>
+
+            <div class="blog-feature">
+
+                <div class="blog-feature-content">
+
+                    <span class="blog-label">
+                        FEATURED ENTRY // 001
+                    </span>
+
+                    <h3>
+                        Big Ideas Start With Small Steps
+                    </h3>
+
+                    <p>
+                        Every project begins somewhere. Sometimes
+                        it starts with a simple idea, a question,
+                        or the desire to build something that has
+                        never existed before.
+                    </p>
+
+                    <a href="#contact" class="btn">
+                        Continue Reading
+                    </a>
+
+                </div>
+
+
+                <div class="blog-orb" aria-hidden="true">
+
+                    <span>
+                        THINK
+                    </span>
+
+                    <span>
+                        BUILD
+                    </span>
+
+                    <span>
+                        INSPIRE
+                    </span>
+
+                </div>
+
+            </div>
+
+
+            <div class="blog-grid">
+
+
+                <article class="blog-card">
+
+                    <span>
+                        TECHNOLOGY
+                    </span>
+
+                    <h3>
+                        Learning Through Building
+                    </h3>
+
+                    <p>
+                        Why creating projects can turn curiosity
+                        into practical knowledge.
+                    </p>
+
+                    <a href="#contact">
+                        Read Entry →
+                    </a>
+
+                </article>
+
+
+                <article class="blog-card">
+
+                    <span>
+                        CREATIVITY
+                    </span>
+
+                    <h3>
+                        Where Ideas Become Real
+                    </h3>
+
+                    <p>
+                        Exploring the journey from imagination
+                        to something you can actually see and use.
+                    </p>
+
+                    <a href="#contact">
+                        Read Entry →
+                    </a>
+
+                </article>
+
+
+                <article class="blog-card">
+
+                    <span>
+                        FUTURE
+                    </span>
+
+                    <h3>
+                        Building Tomorrow
+                    </h3>
+
+                    <p>
+                        Thinking about technology, creativity and
+                        the possibilities waiting ahead.
+                    </p>
+
+                    <a href="#contact">
+                        Read Entry →
+                    </a>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- ======================================
+             CONTACT
+             ====================================== -->
+
+        <section id="contact" class="section contact-section">
+
+            <div class="section-heading">
+
+                <p class="eyebrow">
+                    LET'S CONNECT
+                </p>
+
+                <h2>
+                    Contact
+                </h2>
+
+            </div>
+
+
+            <div class="contact-card">
+
+                <div class="contact-card-content">
+
+                    <span class="section-tag">
+                        COMMUNICATION CHANNEL
+                    </span>
+
+                    <h3>
+                        Let's Build Something Amazing
+                    </h3>
+
+                    <p>
+                        Have an idea, a project, or something
+                        creative you would like to share?
+                        This is where the next conversation begins.
+                    </p>
+
+
+                    <div class="contact-actions">
+
+                        <a
+                            href="mailto:your-email@example.com"
+                            class="btn"
+                        >
+                            Send Email
+                        </a>
+
+                        <button
+                            type="button"
+                            id="copy-email-btn"
+                            class="btn secondary"
+                            data-email="your-email@example.com"
+                        >
+                            Copy Email
+                        </button>
+
+                        <a
+                            href="#home"
+                            class="btn secondary"
+                        >
+                            Back Home
+                        </a>
+
+                    </div>
+
+                    <div class="social-links">
+
+                        <a href="#" class="social-link" aria-label="GitHub" target="_blank" rel="noopener">GitHub</a>
+                        <a href="#" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">Instagram</a>
+                        <a href="#" class="social-link" aria-label="YouTube" target="_blank" rel="noopener">YouTube</a>
+                        <a href="#" class="social-link" aria-label="TikTok" target="_blank" rel="noopener">TikTok</a>
+
+                    </div>
+
+                </div>
+
+
+                <!-- CONTACT HUD -->
+
+                <div class="contact-hud">
+
+                    <div>
+
+                        <span>
+                            CHANNEL
+                        </span>
+
+                        <strong>
+                            EMAIL
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            STATUS
+                        </span>
+
+                        <strong>
+                            READY
+                        </strong>
+
+                    </div>
+
+
+                    <div>
+
+                        <span>
+                            RESPONSE
+                        </span>
+
+                        <strong>
+                            OPEN
+                        </strong>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- ==========================================
+         FOOTER
+         ========================================== -->
+
+    <footer>
+
+        <div class="footer-logo">
+            STUART
+        </div>
+
+        <p>
+            © <span id="year">2026</span> Stuart.
+            Dream • Create • Inspire.
+        </p>
+
+        <p class="footer-status">
+            SYSTEM ONLINE • BUILDING THE FUTURE
+        </p>
+
+    </footer>
+
+
+    <!-- ==========================================
+         BACK TO TOP
+         ========================================== -->
+
+    <button
+        class="back-to-top"
+        aria-label="Back to top"
+    >
+        ↑
+    </button>
+
+
+    <!-- ==========================================
+         CURSOR GLOW (desktop only)
+         ========================================== -->
+
+    <div class="cursor-glow" id="cursor-glow" aria-hidden="true"></div>
+
+
+    <!-- ==========================================
+         TOAST NOTIFICATION
+         ========================================== -->
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+
+    <!-- ==========================================
+         STARFIELD CANVAS
+         ========================================== -->
+
+    <canvas id="starfield" aria-hidden="true"></canvas>
+
+
+    <!-- ==========================================
+         JAVASCRIPT
+         ========================================== -->
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
